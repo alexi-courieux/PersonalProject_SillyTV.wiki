@@ -1,7 +1,7 @@
 ### Here you can find all the features that we implement or plan to into the website.
 
 # Release 0.1.0 (in development):
-_launch date : undefined_
+_**launch date :** undefined_
 * Planning interface for streamers (creation/edition)
 * Planning interface for users (visualisation) 
 * Article interface for streamers (creation/edition)
@@ -9,6 +9,7 @@ _launch date : undefined_
 * Presentation pages ("Who are we ?", "Home", ...)
 
 # Release 0.1.1 (in design):
+_**launch date** : undefined_
 * User settings (username, password, profile image, preferences)
 
 # To come ...
