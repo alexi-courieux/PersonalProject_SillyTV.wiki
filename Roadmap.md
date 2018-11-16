@@ -14,3 +14,4 @@ _launch date : undefined_
 # To come ...
 * **Giveaways** interface for streamers, users can come to the website to get their gift.
 * **Twitch** interface for users, where they can see all online streamers at the same time.
+* **Games** presentations
