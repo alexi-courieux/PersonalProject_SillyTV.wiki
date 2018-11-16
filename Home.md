@@ -1,3 +1,4 @@
+# SillyTV Website
 # What is it ?
 SillyTV is a website for our streaming group but also to promote our games.
 The main objective is to provide to followers informations like streaming planning, news (giveaways, vacations, ...) and an dynamic interface to see all the lives from streamers within the group.
