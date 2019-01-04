@@ -11,6 +11,7 @@ _**launch date :** undefined_
 # Release 0.1.1 (in design):
 _**launch date** : undefined_
 * User settings (username, password, profile image, preferences)
+* Vacation interface for streamers, allowing them to automatically hide their planning whithout deleting it.
 
 # To come ...
 * **Giveaways** interface for streamers, users can come to the website to get their gift.
